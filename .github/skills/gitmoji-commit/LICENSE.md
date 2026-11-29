@@ -1,0 +1,1 @@
+Denne skillen er hentet fra [navikt/helse-sas-meta](https://github.com/navikt/helse-sas-meta/tree/master/.github/skills/gitmoji-commit) og tilpasset slik at medforfattere slås opp i Git-historikken i stedet for i en teamliste, og issues ligger i repoet commiten gjelder.
