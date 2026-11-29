@@ -1,0 +1,11 @@
+{
+  "sikkerhet": {
+    "vulnerability_alerts": true,
+    "dependabot_security_updates": "enabled",
+    "secret_scanning": "enabled",
+    "secret_scanning_push_protection": "enabled"
+  },
+  "workflowPermissions": {
+    "default_workflow_permissions": "read"
+  }
+}

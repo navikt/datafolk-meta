@@ -72,3 +72,18 @@ hent-repoer:
 [group('Verktøy')]
 describe:
     @meta --parallel --exclude . exec gh repo view --json description -q .description
+
+# Sjekk GitHub-innstillingene mot github-innstillinger/fasit.json. Endrer ingenting.
+[group('GitHub-innstillinger')]
+sjekk-innstillinger *repoer:
+    @node "{{ justfile_directory() }}/github-innstillinger/innstillinger.mjs" sjekk {{ repoer }}
+
+# Fiks avvik fra github-innstillinger/fasit.json. Viser endringene og spør først.
+[group('GitHub-innstillinger')]
+fiks-innstillinger *repoer:
+    @node "{{ justfile_directory() }}/github-innstillinger/innstillinger.mjs" patch {{ repoer }}
+
+# Vis GitHub-innstillingene til ett repo. Nyttig når fasiten skal utvides.
+[group('GitHub-innstillinger')]
+vis-innstillinger repo:
+    @node "{{ justfile_directory() }}/github-innstillinger/innstillinger.mjs" vis {{ repo }}
