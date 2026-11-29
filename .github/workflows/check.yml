@@ -19,6 +19,16 @@ jobs:
       - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4.0.0
         with:
           just-version: 1.59.0
+      - name: Sjekk metaoppsett
+        run: |
+          jq -e '.projects | has("datafolk-meta") | not' .meta.yaml
+          diff <(jq -r '.projects | keys[] | "/" + .' .meta.yaml) <(grep '^/' .gitignore)
+      - name: Sjekk at actions er låst til SHA
+        run: |
+          if grep -nE '^\s*(- )?uses:' .github/workflows/*.yml | grep -vE 'uses: +(\./|[^@ ]+@[0-9a-f]{40}( |$))'; then
+            echo "Lås actions over til en commit-SHA, med versjonen som kommentar."
+            exit 1
+          fi
       - name: Sjekk shell-skript
         run: shellcheck oppdater_metaoppsett.sh pull-and-describe.sh
       - name: Sjekk justfile
