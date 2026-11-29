@@ -1,0 +1,11 @@
+{
+  "projects": {
+    "ansvarlig-data-science-playbook": "git@github.com:navikt/ansvarlig-data-science-playbook.git",
+    "cplt-ds-instruksjoner": "git@github.com:navikt/cplt-ds-instruksjoner.git",
+    "dataseksjonens-deploy-guide": "git@github.com:navikt/dataseksjonens-deploy-guide.git",
+    "di-python-data-analyse": "git@github.com:navikt/di-python-data-analyse.git",
+    "innsikt-og-informasjon-advent-of-code": "git@github.com:navikt/innsikt-og-informasjon-advent-of-code.git",
+    "nav-quarto-brand": "git@github.com:navikt/nav-quarto-brand.git",
+    "python-mal-2025": "git@github.com:navikt/python-mal-2025.git"
+  }
+}
