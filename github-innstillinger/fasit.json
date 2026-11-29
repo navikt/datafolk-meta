@@ -1,4 +1,8 @@
 {
+  "repo": {
+    "allow_auto_merge": true,
+    "allow_rebase_merge": true
+  },
   "sikkerhet": {
     "vulnerability_alerts": true,
     "dependabot_security_updates": "enabled",
