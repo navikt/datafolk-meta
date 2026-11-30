@@ -3,7 +3,6 @@
 *.swp
 .pull-state
 .pull-state.*
-/ansvarlig-data-science-playbook
 /dataseksjonens-deploy-guide
 /di-python-data-analyse
 /innsikt-og-informasjon-advent-of-code
